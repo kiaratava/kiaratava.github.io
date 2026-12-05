@@ -6,7 +6,7 @@
       "description": "Some additional details about the website",
       "author": [],
       "contents": "\n\n\n\n",
-      "last_modified": "2026-12-05T06:03:56+00:00"
+      "last_modified": "2026-12-05T07:06:13+00:00"
     },
     {
       "path": "index.html",
@@ -14,7 +14,7 @@
       "description": "My Portfolio Website",
       "author": [],
       "contents": "\nWelcome\nHi! My name is Kiara Tavakoli. I am a student at Santa Barbara City College interested in psychology and understanding how everyday habits relate to the way we think, learn, and live.\nThis website displays the work I have done in my PSY150 class and the questions I’m exploring through data.\nA question I care about\nDo students who walk more tend to have higher GPAs?\nMy final project explores the relationship between daily steps and GPA while accounting for study time and sleep. I am interested in how these everyday routines relate to academic performance.\nSomething I have learned with data\nOne thing I’ve learned is that finding a relationship between two variables does not mean that one causes the other.\nIn PSY150, I’ve learned to use R to create graphs and analyze relationships. These tools help me look beyond an initial impression and consider what the evidence actually supports.\nSee my work on GitHub\n\n\n\n\n\n\n",
-      "last_modified": "2026-12-05T06:03:57+00:00"
+      "last_modified": "2026-12-05T07:06:14+00:00"
     }
   ],
   "collections": ["posts/posts.json"]
